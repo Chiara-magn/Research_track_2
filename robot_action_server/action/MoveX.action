@@ -1,5 +1,0 @@
-float64 target_x
----
-bool success
----
-float64 current_x
